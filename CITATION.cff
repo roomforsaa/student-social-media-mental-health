@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+title: "Prediksi Skor Kesehatan Mental Mahasiswa dari Perilaku Media Sosial"
+type: software
+authors:
+  - name: roomforsaa
+version: 0.1.0
+date-released: 2026-12-21
+license: MIT
+repository-code: "https://github.com/roomforsaa/student-social-media-mental-health"
