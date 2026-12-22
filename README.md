@@ -5,9 +5,6 @@ penggunaan media sosial, kebiasaan belajar, tidur, dan aktivitas fisik. Data
 memuat 5.000 rekam dan 13 kolom. Target adalah `Mental_Health_Score` (skor
 3,6–9,4); tugasnya regresi berganda.
 
-Proyek ini adalah basis laporan skripsi, bukan artikel jurnal yang telah terbitan.
-Hasil utama adalah perbandingan tiga model dengan validasi silang dan evaluasi
-data uji 20%.
 
 ## Ringkasan hasil
 
